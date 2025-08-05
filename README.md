@@ -4,7 +4,7 @@ This project involves the design, simulation, and analysis of a dual-band Freque
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - Dual-band operation (2.4 GHz and 5 GHz).
 - Passive design with no external power required.
@@ -13,7 +13,7 @@ This project involves the design, simulation, and analysis of a dual-band Freque
 
 ---
 
-## 🔧 Materials & Design
+##  Materials & Design
 
 - **Substrate**: FR-4 (εr ≈ 4.4), thickness: 1.6 mm
 - **Patch Material**: PEC (Perfect Electric Conductor)
